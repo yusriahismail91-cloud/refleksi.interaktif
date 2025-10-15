@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Refleksi Pembelajaran</title>
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      background-color: #fff9f0;
+      color: #333;
+      text-align: center;
+      padding: 20px;
+    }
+
+    h1 {
+      margin-bottom: 10px;
+    }
+
+    .header-inputs {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-bottom: 20px;
+    }
+
+    input[type="text"] {
+      padding: 6px 10px;
+      border: 2px solid #ccc;
+      border-radius: 8px;
+      width: 180px;
+      font-size: 14px;
+    }
+
+    table {
+      border-collapse: collapse;
+      margin: 0 auto 20px;
+      width: 90%;
+      max-width: 700px;
+    }
+
+    th, td {
+      border: 2px solid #ffbf80;
+      padding: 10px;
+    }
+
+    th {
+      background-color: #fcb87e;
+    }
+
+    td:first-child {
+      text-align: left;
+    }
+
+    button {
+      font-size: 18px;
+      border: none;
+      background: none;
+      cursor: pointer;
+    }
+
+    button.check {
+      color: green;
+    }
+
+    button.cross {
+      color: red;
+    }
+
+    textarea {
+      width: 90%;
+      max-width: 700px;
+      height: 80px;
+      border-radius: 10px;
+      border: 2px solid #ffbf80;
+      padding: 10px;
+      resize: none;
+      font-size: 14px;
+    }
+
+    .footer {
+      margin-top: 20px;
+      font-size: 13px;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+  <h1>Refleksi Pembelajaran</h1>
+  <div class="header-inputs">
+    <div>
+      <label for="nama"><b>Nama:</b></label>
+      <input type="text" id="nama" placeholder="Ketik nama kamu..." />
+    </div>
+    <div>
+      <label for="kelas"><b>Kelas:</b></label>
+      <input type="text" id="kelas" placeholder="Ketik kelas..." />
+    </div>
+  </div>
+
+  <table>
+    <tr>
+      <th>🌟 Aku Mampu</th>
+      <th>✅ Sudah Bisa</th>
+      <th>❌ Masih Perlu Belajar</th>
+    </tr>
+    <tr>
+      <td>Menentukan hubungan antara gaya, waktu, dan perubahan momentum</td>
+      <td><button onclick="toggle(this)" class="check">✅</button></td>
+      <td><button onclick="toggle(this)" class="cross">❌</button></td>
+    </tr>
+    <tr>
+      <td>Menyebutkan contoh penerapan momentum dan impuls dalam kehidupan sehari-hari</td>
+      <td><button onclick="toggle(this)" class="check">✅</button></td>
+      <td><button onclick="toggle(this)" class="cross">❌</button></td>
+    </tr>
+    <tr>
+      <td>Melakukan percobaan untuk membuktikan hubungan antara momentum dan impuls</td>
+      <td><button onclick="toggle(this)" class="check">✅</button></td>
+      <td><button onclick="toggle(this)" class="cross">❌</button></td>
+    </tr>
+    <tr>
+      <td>Menyimpulkan hasil percobaan dengan tepat</td>
+      <td><button onclick="toggle(this)" class="check">✅</button></td>
+      <td><button onclick="toggle(this)" class="cross">❌</button></td>
+    </tr>
+  </table>
+
+  <h3>Apa yang bisa aku lakukan lebih baik besok?</h3>
+  <textarea placeholder="Tuliskan refleksimu di sini..."></textarea>
+
+  <div class="footer">
+    <p>Dibuat untuk refleksi pembelajaran momentum dan impuls ⚡</p>
+  </div>
+
+  <script>
+    function toggle(btn) {
+      const row = btn.parentElement.parentElement;
+      const buttons = row.querySelectorAll("button");
+      buttons.forEach(b => b.style.opacity = "0.3");
+      btn.style.opacity = "1";
+    }
+  </script>
+</body>
+</html>
